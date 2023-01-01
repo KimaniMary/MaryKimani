@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta Tag -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- SEO -->
+    <meta name="description" content="Mary Kimani, Data Scientist specializing in Cloud Computing and Kubernetes. Masters in Data Science from Botswana. LGBTQI tech ambassador and open source contributor.">
+    <meta name="author" content="Mary Kimani">
+    <meta name="url" content="https://kimanimary.github.io">
+    <meta name="copyright" content="Mary Kimani">
+    <meta name="robots" content="index,follow">
+    <title>Mary Kimani ~ Data Scientist | Cloud & Kubernetes</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/favicon/fav.png">
+    <link rel="apple-touch-icon" sizes="144x144" type="image/x-icon" href="images/favicon/apple-touch-icon.png" />
+    <!-- All CSS Plugins -->
+    <link rel="stylesheet" type="text/css" href="css/plugin.css" />
+    <!-- Main CSS Stylesheet -->
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <!-- New Layout Theme CSS -->
+    <link rel="stylesheet" type="text/css" href="css/modern-theme.css" />
+    <!-- Matrix Canvas Stylesheet -->
+    <link rel="stylesheet" type="text/css" href="css/matrix.css" />
+    <!-- Google Web Fonts  -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <meta name="description"
+        content='Mary Kimani is a Data Scientist specializing in Cloud Computing, Kubernetes, and Machine Learning. Masters in Data Science from Botswana. LGBTQI tech ambassador and active open source contributor.'>
+    <meta name="twitter:card" content='images/favicon/fav.png'>
+    <meta name="twitter:site" content="https://github.com/KimaniMary">
+    <meta name="twitter:title" content="Mary Kimani - Data Scientist | Cloud & Kubernetes | LGBTQI Tech Ambassador">
+    <meta name="twitter:description"
+        content='Data Scientist and open source contributor specializing in Machine Learning, Cloud Computing, Kubernetes, and MLOps. LGBTQI tech ambassador promoting diversity in tech.'>
+    <meta name="twitter:creator" content="https://github.com/KimaniMary">
+    <meta name="twitter:image" content="images/favicon/fav.png">
+    <meta name="twitter:domain" content="https://github.com/KimaniMary">
+    <meta name="keywords"
+        content="Mary Kimani, Data Scientist, Data Science, Machine Learning, Cloud Computing, Kubernetes, MLOps, Python, AWS, Azure, GCP, Open Source, LGBTQI Tech Ambassador, Botswana">
+</head>
+
+<body onload="initializeProfile();">
+    <!--Matrix Canvas Background-->
+    <canvas id="c" class="matrix"></canvas>
+
+    <!-- Main Layout Container -->
+    <div class="layout-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-content">
+                <!-- Profile Header -->
+                <div class="profile-header">
+                    <div class="profile-badge" id="profile-subtitle">Open Source Contributor | 🏳️‍🌈 LGBTQI Tech Ambassador</div>
+                    <h1 class="profile-name" id="profile-name">Mary Kimani</h1>
+                    <h2 class="profile-title" id="profile-title">Data Scientist</h2>
+                    <p class="profile-location" id="profile-location">📍 Botswana</p>
+                </div>
+
+                <!-- Social Links -->
+                <div class="sidebar-social" id="social-links">
+                    <a href="#" target="_blank" class="social-btn github" id="github-link" style="display: none;">
+                        <i class="fa fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="#" target="_blank" class="social-btn linkedin" id="linkedin-link" style="display: none;">
+                        <i class="fa fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="#" target="_blank" class="social-btn medium" id="medium-link" style="display: none;">
+                        <i class="fa fa-medium"></i>
+                        <span>Medium</span>
+                    </a>
+                    <a href="#" target="_blank" class="social-btn twitter" id="twitter-link" style="display: none;">
+                        <i class="fa fa-twitter"></i>
+                        <span>Twitter</span>
+                    </a>
+                    <a href="#" target="_blank" class="social-btn email" id="email-link" style="display: none;">
+                        <i class="fa fa-envelope-o"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+
+                <!-- Education Section -->
+                <div class="sidebar-section">
+                    <h3 class="section-title">
+                        <i class="fa fa-graduation-cap"></i>
+                        Education
+                    </h3>
+                    <div class="education-info">
+                        <div class="education-status" id="education-status">Completed</div>
+                        <div class="education-institution" id="education-institution">Botswana</div>
+                        <div class="education-degree" id="education-degree">Masters in Data Science</div>
+                    </div>
+                </div>
+
+                <!-- Experience Section -->
+                <div class="sidebar-section" id="experience-section" style="display: none;">
+                    <h3 class="section-title">
+                        <i class="fa fa-briefcase"></i>
+                        Experience
+                    </h3>
+                    <div class="experience-info">
+                        <div class="experience-years" id="experience-display"></div>
+                        <div class="experience-label">Years in Data Science</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Skills Section -->
+            <section class="content-section skills-section">
+                <div class="section-header">
+                    <h2 class="section-heading">
+                        <span class="section-number">01</span>
+                        Skills & Technologies
+                    </h2>
+                </div>
+                <div class="skills-container" id="skills-container">
+                    <!-- Skills will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Open Source Section -->
+            <section class="content-section opensource-section" id="opensource-section" style="display: none;">
+                <div class="section-header">
+                    <h2 class="section-heading">
+                        <span class="section-number">02</span>
+                        Open Source Contributions
+                    </h2>
+                </div>
+                <p class="section-description" id="opensource-description"></p>
+                <div class="projects-container" id="projects-container">
+                    <!-- Projects will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Interests Section -->
+            <section class="content-section interests-section">
+                <div class="section-header">
+                    <h2 class="section-heading">
+                        <span class="section-number">03</span>
+                        Interests & Passions
+                    </h2>
+                </div>
+                <div class="interests-container" id="interests-container">
+                    <!-- Interests will be populated by JavaScript -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- All Javascript Plugins  -->
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/plugin.js"></script>
+    <!-- Profile Configuration -->
+    <script type="text/javascript" src="js/config.js"></script>
+    <!-- Main Javascript File  -->
+    <script type="text/javascript" src="js/scripts.js"></script>
+</body>
+
+</html>
